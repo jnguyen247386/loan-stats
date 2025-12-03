@@ -78,3 +78,9 @@ APY
 
 This project is deployed using **Vercel**.\
 Pushes to `main` trigger an automatic build and redeploy.
+
+## QR code
+
+Scan to open the live app:
+
+[![QR Code](public/qr.png)](https://loanstats7.vercel.app/)
